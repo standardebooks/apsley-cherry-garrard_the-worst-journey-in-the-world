@@ -39,15 +39,15 @@
 		<meta property="file-as" refines="#fulltitle">Worst Journey in the World, The</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">British Antarctic ("Terra Nova") Expedition (1910-1913)</dc:subject>
-		<dc:subject id="subject-2">Cherry-Garrard, Apsley, 1886-1959--Travel--Antarctica</dc:subject>
-		<dc:subject id="subject-3">Antarctica--Discovery and exploration--British</dc:subject>
-		<dc:subject id="subject-4">Scott, Robert Falcon, 1868-1912--Travel--Antarctica</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">n50049882</meta>
+		<dc:subject id="subject-2">Cherry-Garrard, Apsley, 1886-1959--Travel--Antarctica</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Antarctica--Discovery and exploration--British</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008114197</meta>
+		<dc:subject id="subject-4">Scott, Robert Falcon, 1868-1912--Travel--Antarctica</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
 		<meta property="schema:genre">Memoir</meta>
